@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة simple_dns_poisoning_detector للغة APL
 
 مكتبة src للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `src`.
